@@ -5,7 +5,7 @@ Microservices-based parking system built using Spring Boot, Eureka, Gateway.
 ## 🔗 Resources
 
 * [Postman Collection](./postman_collection.json)
-* [Eureka Dashboard](http://localhost:8761)
+* [Eureka Dashboard](./docs/dashboard.png)
 
 ### 📥 Postman Collection
 
