@@ -4,6 +4,7 @@ Microservices-based parking system built using Spring Boot, Eureka, Gateway.
 
 ## 🔗 Resources
 
+* [GitHub Repository](https://github.com/dilum-shamilka/microservive-parking-system)
 * [Postman Collection](./postman_collection.json)
 * [Eureka Dashboard](./docs/dashboard.png)
 
@@ -16,13 +17,6 @@ The Postman collection contains the API requests required to test the Smart Park
 ```text
 ./postman_collection.json
 ```
-
-**Main API Gateway Path:**
-
-```text
-http://localhost:8080
-```
-
 The collection can be imported into Postman to test the available APIs through the API Gateway.
 
 ### 📊 Eureka Dashboard
@@ -32,7 +26,7 @@ The Eureka Server provides a dashboard to monitor and manage registered microser
 **Eureka Dashboard Path:**
 
 ```text
-http://localhost:8761
+./docs/dashboard.png
 ```
 
 Open the above URL in a browser while the Eureka Server is running to view the registered services.
@@ -52,3 +46,4 @@ Open the above URL in a browser while the Eureka Server is running to view the r
 * Smart reservation and space updates
 * Payment with mock validation
 * PDF receipt generation
+
